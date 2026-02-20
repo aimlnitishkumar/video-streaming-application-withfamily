@@ -20,3 +20,5 @@ class ContentAdmin(admin.ModelAdmin):
 @admin.register(SiteConfig)
 class SiteConfigAdmin(admin.ModelAdmin):
     list_display = ('site_name', 'logo')
+
+
